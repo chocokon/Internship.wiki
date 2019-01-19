@@ -1,8 +1,8 @@
 #오늘 한 일
-     - maven 환경별 빌드 개발
-     - request url 및 content-type 에 따른 Response 구분 Servlet web application 개발
-     - Servlet 을 이용한 웹캐쉬 개발 구상
-     - maven 공부(인터넷 정보), Servlet(Head first servlet p38~83) 공부
+* maven 환경별 빌드 개발
+* request url 및 content-type 에 따른 Response 구분 Servlet web application 개발
+* Servlet 을 이용한 웹캐쉬 개발 구상
+* maven 공부(인터넷 정보), Servlet(Head first servlet p38~83) 공부
 
 #내일 할 일
      - 멘토님이 내주시는 과제
