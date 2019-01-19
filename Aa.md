@@ -51,16 +51,16 @@
 * 프로젝트 생성에 필요한 단계 과정
 * maven에서 정의하고 있는 빋드 순서, 원하는 단계까지만 수행 가능
 * Clean – Default - site 로 구성
-> Clean : 이전 빌드시 생성되었던 산출물 삭제<br>
-> Default : 프로젝트 배포절차<br>
-> Validate : 프로젝트 검사, 필요한 모든 정보가 사용가능한지 확인<br>
-> Compile : 프로젝트의 소스코드 컴파일<br>
-> Test : 유닛 테스트 수행 (테스트 실패시 빌드 실패로 처리) <br>
-> Pacakge : 컴파일된 소스 코드와 리소스들 패키지로 생성(for jar 배포) <br>
-> Verify : 통합 테스트 결과 검사, 품질 기준을 충족하는지 확인<br>
-> Install : 패키지를 로컬 저장소에 설치<br>
-> Deploy : 만들어진 package를 원격 저장소에 release<br>
-> Site : 프로젝트 문서화 절차<br>
+   > Clean : 이전 빌드시 생성되었던 산출물 삭제<br>
+   > Default : 프로젝트 배포절차<br>
+   > Validate : 프로젝트 검사, 필요한 모든 정보가 사용가능한지 확인<br>
+   > Compile : 프로젝트의 소스코드 컴파일<br>
+   > Test : 유닛 테스트 수행 (테스트 실패시 빌드 실패로 처리) <br>
+   > Pacakge : 컴파일된 소스 코드와 리소스들 패키지로 생성(for jar 배포) <br>
+   > Verify : 통합 테스트 결과 검사, 품질 기준을 충족하는지 확인<br>
+   > Install : 패키지를 로컬 저장소에 설치<br>
+   > Deploy : 만들어진 package를 원격 저장소에 release<br>
+   > Site : 프로젝트 문서화 절차<br>
 
 * POM 정보 찾기
 http://mvnrepository.com 에서 필요한 라이브러리의 POM 검색 가능
