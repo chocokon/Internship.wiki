@@ -1,8 +1,8 @@
-1. bash 를 이용해 프로젝트 github 에 업로드
+## 1. bash 를 이용해 프로젝트 github 에 업로드
 * 로컬의 새로운 디렉토리에 있는 프로젝트를 github에 업로드시 git pull ~ --allow-unrelated-histories 를 통해 먼저 merge 후 push
 * 프로젝트 하위 폴더에 .git 파일이 존재하는 경우 github 리포지토리에서 빈 폴더로 인식 -> 삭제
 
-2. Maven
+## 2. Maven
 * 라이브러리 자동 관리 툴. 프로젝틀 개발하면서 필요한 라이브러리들과 또 그 라이브러리들에 필요한 라이브러리까지 자동으로 설치, 업데이트 해주는 관리도구
 
 * Maven Plugin
@@ -52,15 +52,15 @@
 * maven에서 정의하고 있는 빋드 순서, 원하는 단계까지만 수행 가능
 * Clean – Default - site 로 구성
 > Clean : 이전 빌드시 생성되었던 산출물 삭제<br>
-> Default : 프로젝트 배포절차
-> Validate : 프로젝트 검사, 필요한 모든 정보가 사용가능한지 확인
-> Compile : 프로젝트의 소스코드 컴파일
-> Test : 유닛 테스트 수행 (테스트 실패시 빌드 실패로 처리)
-> Pacakge : 컴파일된 소스 코드와 리소스들 패키지로 생성(for jar 배포)
-> Verify : 통합 테스트 결과 검사, 품질 기준을 충족하는지 확인
-> Install : 패키지를 로컬 저장소에 설치
-> Deploy : 만들어진 package를 원격 저장소에 release
-> Site : 프로젝트 문서화 절차
+> Default : 프로젝트 배포절차<br>
+> Validate : 프로젝트 검사, 필요한 모든 정보가 사용가능한지 확인<br>
+> Compile : 프로젝트의 소스코드 컴파일<br>
+> Test : 유닛 테스트 수행 (테스트 실패시 빌드 실패로 처리) <br>
+> Pacakge : 컴파일된 소스 코드와 리소스들 패키지로 생성(for jar 배포) <br>
+> Verify : 통합 테스트 결과 검사, 품질 기준을 충족하는지 확인<br>
+> Install : 패키지를 로컬 저장소에 설치<br>
+> Deploy : 만들어진 package를 원격 저장소에 release<br>
+> Site : 프로젝트 문서화 절차<br>
 
 * POM 정보 찾기
 http://mvnrepository.com 에서 필요한 라이브러리의 POM 검색 가능
@@ -76,7 +76,7 @@ http://mvnrepository.com 에서 필요한 라이브러리의 POM 검색 가능
 * Servlet 파일은 반드시 java src 디렉토리에 위치해야함
 
 
-3. Servlet
+## 3. Servlet
 * 어제만든 로그인 시스템 다시 한번 살펴봄
 * html 페이지에서 입력한 아이디, 비밀번호를 json  형태로 출력해주는데, 출력 페이지 주소가 web.xml에서 정의한 url이 아니고 서블릿 클래스에 접근해서 보여주고있었음
 * 아마 멘토님께서 말씀하신 그냥 클라이언트에서 받은데이터를 보여준것에 불과하다는말씀이 이것인것같다.
